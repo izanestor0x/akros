@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ca">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Akros &middot; Expedicions d'alta muntanya amb guies certificats</title>
+    <meta name="description" content="Akros organitza expedicions d'alta muntanya amb guies certificats, aclimatació progressiva i tota la logística resolta: Aconcagua, Kilimanjaro i Mont Blanc.">
+    <meta name="author" content="Izan Estor">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ca_ES">
+    <meta property="og:title" content="Akros &middot; Expedicions d'alta muntanya amb guies certificats">
+    <meta property="og:description" content="Akros organitza expedicions d'alta muntanya amb guies certificats, aclimatació progressiva i tota la logística resolta: Aconcagua, Kilimanjaro i Mont Blanc.">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/estil.css">
+  </head>
+  <body>
+    <a class="salta" href="#principal">Salta al contingut</a>
+
+    <!-- Capçalera: logo, navegació principal i botó de reserva -->
+    <header class="capcalera">
+      <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="30" height="27"><span>Akros</span></a>
+      <nav aria-label="Principal">
+        <ul class="menu">
+          <li><a href="expedicions.html">Expedicions</a></li>
+          <li><a href="serveis.html">Serveis</a></li>
+          <li><a href="preus.html">Preus</a></li>
+          <li><a href="nosaltres.html">Nosaltres</a></li>
+          <li><a href="paleta.html">Paleta</a></li>
+          <li><a href="index.html#seus">Seus</a></li>
+          <li><a href="contacte.html">Contacte</a></li>
+        </ul>
+      </nav>
+      <a class="boto" href="contacte.html">Reservar</a>
+    </header>
+
+    <!-- Contingut principal de la pàgina d'inici -->
+    <main id="principal">
+
+      <!-- Portada amb imatge, eslògan i accions principals -->
+      <section class="hero" aria-labelledby="titol-hero">
+        <div class="hero__text">
+          <p class="hero__etiqueta">Expedicions d'alta muntanya</p>
+          <h1 id="titol-hero"><span class="bloc">El cim,</span> <span class="bloc">pas a pas.</span></h1>
+          <p>Guies certificats, aclimatació <em>sense pressa</em> i tota la logística resolta. Tu només has de pujar.</p>
+          <div class="botons">
+            <a class="boto" href="expedicions.html">Veure expedicions</a>
+            <a class="boto boto--buit" href="#com-treballem">Com treballem</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Properes expedicions: cada targeta és un TouristTrip de Schema.org -->
+      <section class="seccio" aria-labelledby="titol-expedicions">
+        <div class="contingut">
+          <div class="seccio__cap">
+            <h2 id="titol-expedicions">Properes expedicions</h2>
+            <a href="expedicions.html">Veure-les totes <span aria-hidden="true">&rarr;</span></a>
+          </div>
+          <ul class="targetes">
+            <li>
+              <article class="targeta" itemscope itemtype="https://schema.org/TouristTrip">
+              <img src="https://images.unsplash.com/photo-1521490918262-b83aee4029e7?w=800&q=70&fm=jpg&fit=crop" alt="Alpinistes al massís del Mont Blanc" width="800" height="500" loading="lazy">
+                <div class="targeta__cos">
+                  <h3 itemprop="name">Aconcagua &middot; 6.961 m</h3>
+                  <p class="targeta__meta"><time datetime="2027-01-15">15 gener 2027</time> &middot; 21 dies &middot; Nivell alt</p>
+                  <p itemprop="description">El cim més alt d'Amèrica per la ruta normal.</p>
+                  <p class="targeta__preu" itemprop="offers" itemscope itemtype="https://schema.org/Offer">des de <data itemprop="price" value="4950">4.950 &euro;</data><meta itemprop="priceCurrency" content="EUR"><link itemprop="availability" href="https://schema.org/InStock"></p>
+                  <a class="boto boto--buit" href="expedicions.html#aconcagua" itemprop="url">Veure la ruta de l'Aconcagua</a>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="targeta" itemscope itemtype="https://schema.org/TouristTrip">
+              <img src="https://images.unsplash.com/photo-1521490918262-b83aee4029e7?w=800&q=70&fm=jpg&fit=crop" alt="Alpinistes al massís del Mont Blanc" width="800" height="500" loading="lazy">
+                <div class="targeta__cos">
+                  <h3 itemprop="name">Kilimanjaro &middot; 5.895 m</h3>
+                  <p class="targeta__meta"><time datetime="2027-02-12">12 febrer 2027</time> &middot; 9 dies &middot; Nivell mitjà</p>
+                  <p itemprop="description">Porta d'entrada a l'alta altitud, sense tècnica d'escalada.</p>
+                  <p class="targeta__preu" itemprop="offers" itemscope itemtype="https://schema.org/Offer">des de <data itemprop="price" value="3200">3.200 &euro;</data><meta itemprop="priceCurrency" content="EUR"><link itemprop="availability" href="https://schema.org/InStock"></p>
+                  <a class="boto boto--buit" href="expedicions.html#kilimanjaro" itemprop="url">Veure el Kilimanjaro</a>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="targeta" itemscope itemtype="https://schema.org/TouristTrip">
+              <img src="https://images.unsplash.com/photo-1521490918262-b83aee4029e7?w=800&q=70&fm=jpg&fit=crop" alt="Alpinistes al massís del Mont Blanc" width="800" height="500" loading="lazy">
+                <div class="targeta__cos">
+                  <h3 itemprop="name">Mont Blanc &middot; 4.808 m</h3>
+                  <p class="targeta__meta"><time datetime="2027-06-21">21 juny 2027</time> &middot; 5 dies &middot; Nivell mitjà-alt</p>
+                  <p itemprop="description">La ruta dels Tres Mont Blancs amb dues nits en refugi.</p>
+                  <p class="targeta__preu" itemprop="offers" itemscope itemtype="https://schema.org/Offer">des de <data itemprop="price" value="1450">1.450 &euro;</data><meta itemprop="priceCurrency" content="EUR"><link itemprop="availability" href="https://schema.org/InStock"></p>
+                  <a class="boto boto--buit" href="expedicions.html#mont-blanc" itemprop="url">Veure el Mont Blanc</a>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Com treballem: tres passos -->
+      <section class="seccio seccio--neu" id="com-treballem" aria-labelledby="titol-treballem">
+        <div class="contingut">
+          <h2 id="titol-treballem">Com treballem</h2>
+          <ol class="passos">
+            <li>
+              <h3>Tria la ruta</h3>
+              <p>T'ajudem a escollir l'expedició que millor s'adapta al teu nivell, al teu calendari i al teu pressupost.</p>
+            </li>
+            <li>
+              <h3>Preparació i documents</h3>
+              <p>Ens ocupem dels permisos, l'assegurança i el material. Tu només has de revisar el passaport.</p>
+            </li>
+            <li>
+              <h3>Expedició amb guia</h3>
+              <p>Grups reduïts, aclimatació progressiva i marge de dies per a la meteorologia.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Guies: imatge amb peu i text -->
+      <section class="seccio" aria-labelledby="titol-guies">
+        <div class="contingut dividit">
+          <img src="https://images.unsplash.com/photo-1504276288612-c18c8df55e05?w=800&q=70&fm=jpg&fit=crop" alt="Guia i alpinistes en una cresta nevada" width="800" height="500" loading="lazy">
+          <div>
+            <h2 id="titol-guies">Guies certificats, grups petits</h2>
+            <p>Tots els nostres guies tenen la titulació internacional <abbr title="Unió Internacional d'Associacions de Guies de Muntanya">UIAGM</abbr>. Mai portem més de <strong>vuit persones per guia</strong>, perquè cada alpinista rebi l'atenció que necessita.</p>
+            <p>El nostre lema: <q>Pujar és opcional; tornar, no.</q></p>
+            <a class="boto boto--buit" href="nosaltres.html">Coneix l'equip</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seus: cada seu és un TravelAgency amb PostalAddress -->
+      <section class="seccio seccio--neu" id="seus" aria-labelledby="titol-seus">
+        <div class="contingut">
+          <h2 id="titol-seus">Les nostres seus</h2>
+          <div class="seus">
+            <img src="img/mapa-seus.svg" alt="Mapa de les seus de Barcelona, Andorra la Vella i Chamonix" width="800" height="500" loading="lazy">
+            <ul class="seus__llista">
+              <li itemscope itemtype="https://schema.org/TravelAgency">
+                <meta itemprop="name" content="Akros Barcelona">
+                <h3>Barcelona</h3>
+                <p itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+                  <span itemprop="streetAddress">Carrer de la Muntanya, 12</span> &middot; <span itemprop="postalCode">08001</span>
+                  <meta itemprop="addressLocality" content="Barcelona">
+                  <meta itemprop="addressCountry" content="ES">
+                </p>
+              </li>
+              <li itemscope itemtype="https://schema.org/TravelAgency">
+                <meta itemprop="name" content="Akros Andorra la Vella">
+                <h3>Andorra la Vella</h3>
+                <p itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+                  <span itemprop="streetAddress">Avinguda Meritxell, 45</span> &middot; <span itemprop="postalCode">AD500</span>
+                  <meta itemprop="addressLocality" content="Andorra la Vella">
+                  <meta itemprop="addressCountry" content="AD">
+                </p>
+              </li>
+              <li itemscope itemtype="https://schema.org/TravelAgency">
+                <meta itemprop="name" content="Akros Chamonix">
+                <h3>Chamonix</h3>
+                <p itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+                  <span itemprop="streetAddress">12 Rue du Mont-Blanc</span> &middot; <span itemprop="postalCode">74400</span>
+                  <meta itemprop="addressLocality" content="Chamonix">
+                  <meta itemprop="addressCountry" content="FR">
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Crida final a l'acció -->
+      <section class="seccio seccio--centrada" aria-labelledby="titol-cta">
+        <div class="contingut">
+          <h2 id="titol-cta">Preparat per al teu primer cim?</h2>
+          <p>Explica'ns què tens al cap i et proposarem la ruta i la data que millor s'adaptin al teu nivell.</p>
+          <div class="botons">
+            <a class="boto" href="contacte.html">Reservar plaça</a>
+            <a class="boto boto--buit" href="tel:+34900000000">Parlar amb un guia</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Peu de pàgina: dades de l'empresa (microdata Schema.org TravelAgency), enllaços i avisos legals -->
+<footer class="peu" itemscope itemtype="https://schema.org/TravelAgency">
+      <div class="peu__graella">
+        <div>
+          <p class="peu__marca" itemprop="name">Akros</p>
+          <p itemprop="description">Expedicions d'alta muntanya.</p>
+          <address>
+            <a href="mailto:info@akros.example" itemprop="email">info@akros.example</a>
+            <a href="tel:+34900000000" itemprop="telephone">+34 900 000 000</a>
+          </address>
+        </div>
+        <nav aria-label="Empresa">
+          <h2>Empresa</h2>
+          <ul>
+            <li><a href="nosaltres.html">Nosaltres</a></li>
+            <li><a href="index.html#seus">Seus</a></li>
+            <li><a href="contacte.html">Treballa amb nosaltres</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Ajuda">
+          <h2>Ajuda</h2>
+          <ul>
+            <li><a href="contacte.html">Contacte</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="privadesa.html#condicions">Condicions</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Legal">
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="privadesa.html">Privadesa</a></li>
+            <li><a href="privadesa.html#galetes">Cookies</a></li>
+            <li><a href="privadesa.html#avis-legal">Avís legal</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="peu__legal">D'interès: <a href="https://www.ifmga.info/">IFMGA</a> · <a href="https://www.meteo.cat/">Servei Meteorològic de Catalunya</a></p>
+      <p class="peu__legal">&copy; 2026 Akros. Projecte acadèmic: empresa fictícia.</p>
+      <p class="peu__legal">Fotos: <a href="https://unsplash.com/photos/Wjc8_-qVlPw">Jens Peter Olesen</a>, <a href="https://unsplash.com/photos/OjRZ6WTghsY">Crispin Jones</a>, <a href="https://unsplash.com/photos/1Tm3z8GcFeU">Charlie Hammond</a>, <a href="https://unsplash.com/photos/ovb543-tw8M">Slava Auchynnikau</a> i <a href="https://unsplash.com/photos/nnAFqayCHcI">Inspire Toud</a>, a <a href="https://unsplash.com/">Unsplash</a>.</p>
+    </footer>
+  </body>
+</html>
