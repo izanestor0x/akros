@@ -526,38 +526,3 @@ fieldset {
 .taula thead th {
   background-color: var(--neu);
 }
-
-/* Paleta */
-.paleta {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: var(--espai);
-}
-
-.mostra h2 {
-  font-size: 1.2rem;
-  margin: 12px 0 4px;
-}
-
-.mostra p {
-  margin: 0 0 4px;
-}
-
-.mostra__color {
-  height: 140px;
-  border: var(--vora);
-}
-
-.mostra__color--tinta { background: var(--tinta); }
-.mostra__color--neu { background: var(--neu); }
-.mostra__color--glacera { background: var(--glacera); }
-.mostra__color--blanc { background: var(--fons); }
-
-@media (max-width: 700px) {
-  .paleta {
-    grid-template-columns: 1fr 1fr;
-  }
-}

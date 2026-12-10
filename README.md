@@ -41,7 +41,6 @@ L'objectiu de la web és que una persona aficionada a la muntanya pugui consulta
 | [Serveis](https://izanestor0x.github.io/akros/serveis.html) | Què inclou cada expedició |
 | [Preus](https://izanestor0x.github.io/akros/preus.html) | Tres plans i lloguer de material |
 | [Nosaltres](https://izanestor0x.github.io/akros/nosaltres.html) | Qui som, valors i equip |
-| [Paleta](https://izanestor0x.github.io/akros/paleta.html) | Colors de la web |
 | [Preguntes freqüents](https://izanestor0x.github.io/akros/faq.html) | Dubtes habituals amb `<details>` |
 | [Contacte](https://izanestor0x.github.io/akros/contacte.html) | Formulari amb consentiment |
 | [Privadesa](https://izanestor0x.github.io/akros/privadesa.html) | Privadesa, galetes i avís legal |
@@ -79,7 +78,6 @@ akros/
 ├── serveis.html
 ├── preus.html
 ├── nosaltres.html
-├── paleta.html
 ├── faq.html
 ├── contacte.html
 ├── privadesa.html
